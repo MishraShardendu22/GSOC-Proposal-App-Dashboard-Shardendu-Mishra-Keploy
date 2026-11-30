@@ -38,7 +38,7 @@ const Footer = () => {
               <span>GitHub</span>
             </Link>
             <Link
-              href="https://www.linkedin.com/in/shardendumishra22/"
+              href="https://www.linkedin.com/in/mishrashardendu22/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex px-4 items-center gap-2.5 text-sm text-muted-foreground hover:text-primary transition-colors"
